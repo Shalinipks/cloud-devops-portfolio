@@ -42,3 +42,7 @@ git push -u origin main
 - Review the portfolio content and add/adjust projects to match your actual work.
 - Add your GitHub repository URL and deployed CloudFront URL to your final submission.
 - Capture screenshots of the deployed CloudFront distribution and relevant S3 configuration/policy.
+
+
+## Live Website
+https://Shalinipks.github.io/cloud-devops-portfolio/
